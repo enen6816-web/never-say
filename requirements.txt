@@ -1,0 +1,6 @@
+# Python依赖列表
+openai>=1.0.0
+requests>=2.31.0
+python-dotenv>=1.0.0
+flask>=2.0.0  # 如果项目使用了Flask
+pillow>=10.0.0  # 用于图片处理（remove_white_bg.py可能需要）
